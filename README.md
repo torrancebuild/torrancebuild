@@ -20,6 +20,7 @@ An AI operations prototype for WhatsApp-first trial class bookings. The workflow
 
 A browser-based aquarium simulator with deterministic ecosystem behaviour, persistence, accessibility support and ambient interaction design.
 
+[Live demo](https://screen-fish-saver.vercel.app) ·
 [View the project](https://github.com/torrancebuild/screen-fish-saver)
 
 ## Focus
